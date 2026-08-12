@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        function maiorNumero(numero1, numero2) {
+    if (numero1 > numero2) {
+        return "O primeiro numero e maior.";
+    } else if (numero2 > numero1) {
+        return "O segundo numero e maior.";
+    } else {
+        return "Os dois numeros sao iguais.";
+    }
+}
+
+var numero1 = Number(prompt("Digite o primeiro numero:"));
+var numero2 = Number(prompt("Digite o segundo numero:"));
+
+var resultado = maiorNumero(numero1, numero2);
+
+alert(resultado);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

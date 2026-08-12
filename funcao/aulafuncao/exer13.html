@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        var alunos = ["João", "Maria", "Carlos", "Ana", "Pedro"];
+
+function procurarAluno(lista, nome) {
+    for (var aluno of lista) {
+        if (aluno == nome) {
+            return "Aluno encontrado.";
+        }
+    }
+
+    return "Aluno não encontrado.";
+}
+
+var nome = prompt("Digite o nome do aluno:");
+
+var resultado = procurarAluno(alunos, nome);
+
+alert(resultado);
+    </script>
+</head>
+<body>
+    
+</body>
+</html>
